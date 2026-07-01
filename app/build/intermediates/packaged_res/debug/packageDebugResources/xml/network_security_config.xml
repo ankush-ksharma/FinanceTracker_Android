@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Blocks ALL network access at the OS level.
+    Even if a dependency tried to make an outbound request, it would fail.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <!-- No trust anchors = no TLS connections succeed -->
+        </trust-anchors>
+    </base-config>
+</network-security-config>

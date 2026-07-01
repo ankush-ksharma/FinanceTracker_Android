@@ -1,0 +1,68 @@
+com.nagp.financetracker.app-lifecycle-livedata-2.8.3-0 C:\Users\ankushsharma03\.gradle\caches\transforms-4\0998c50dd652c2981059b99f71b25ee0\transformed\lifecycle-livedata-2.8.3\res
+com.nagp.financetracker.app-core-ktx-1.13.1-1 C:\Users\ankushsharma03\.gradle\caches\transforms-4\0c8e7df6b6dc2247f585cd879531b39c\transformed\core-ktx-1.13.1\res
+com.nagp.financetracker.app-savedstate-ktx-1.2.1-2 C:\Users\ankushsharma03\.gradle\caches\transforms-4\11053052583f187a807898b3c32715da\transformed\savedstate-ktx-1.2.1\res
+com.nagp.financetracker.app-ui-graphics-release-3 C:\Users\ankushsharma03\.gradle\caches\transforms-4\1569f7516b151af4bb313ffd63627659\transformed\ui-graphics-release\res
+com.nagp.financetracker.app-room-ktx-2.6.1-4 C:\Users\ankushsharma03\.gradle\caches\transforms-4\1cb3e27e579ff436dcff89d922103c2f\transformed\room-ktx-2.6.1\res
+com.nagp.financetracker.app-activity-ktx-1.9.0-5 C:\Users\ankushsharma03\.gradle\caches\transforms-4\1d197fb7ab79f3834ab35f4f5461bf86\transformed\activity-ktx-1.9.0\res
+com.nagp.financetracker.app-animation-release-6 C:\Users\ankushsharma03\.gradle\caches\transforms-4\21c943190c067eebfdb4005f5a7083cb\transformed\animation-release\res
+com.nagp.financetracker.app-lifecycle-runtime-release-7 C:\Users\ankushsharma03\.gradle\caches\transforms-4\237e59ebeeb2f41bceccfb00565d8da8\transformed\lifecycle-runtime-release\res
+com.nagp.financetracker.app-datastore-core-release-8 C:\Users\ankushsharma03\.gradle\caches\transforms-4\2be48af2e446dfd5cc214d744ea95274\transformed\datastore-core-release\res
+com.nagp.financetracker.app-sqlite-framework-2.4.0-9 C:\Users\ankushsharma03\.gradle\caches\transforms-4\2fae0e1b393281fbe0c14d3476ceb131\transformed\sqlite-framework-2.4.0\res
+com.nagp.financetracker.app-hilt-navigation-1.2.0-10 C:\Users\ankushsharma03\.gradle\caches\transforms-4\2fe7a931fcb1a3e97bb349f99cf137a7\transformed\hilt-navigation-1.2.0\res
+com.nagp.financetracker.app-ui-release-11 C:\Users\ankushsharma03\.gradle\caches\transforms-4\3a63f6d91288c439e37d19ce633e9594\transformed\ui-release\res
+com.nagp.financetracker.app-material-icons-core-release-12 C:\Users\ankushsharma03\.gradle\caches\transforms-4\41dadbfcfc3f5970b395d8757644f45d\transformed\material-icons-core-release\res
+com.nagp.financetracker.app-activity-compose-1.9.0-13 C:\Users\ankushsharma03\.gradle\caches\transforms-4\4574fd8cc832efa726d0b4822be8df2f\transformed\activity-compose-1.9.0\res
+com.nagp.financetracker.app-security-crypto-1.1.0-14 C:\Users\ankushsharma03\.gradle\caches\transforms-4\4637337d7b1c012f92a45008b856883d\transformed\security-crypto-1.1.0\res
+com.nagp.financetracker.app-datastore-release-15 C:\Users\ankushsharma03\.gradle\caches\transforms-4\4899ebd508b8c3525db7a220c4d5f1c3\transformed\datastore-release\res
+com.nagp.financetracker.app-ui-unit-release-16 C:\Users\ankushsharma03\.gradle\caches\transforms-4\4aea605cc24a665c484959ddf7e21bc0\transformed\ui-unit-release\res
+com.nagp.financetracker.app-lifecycle-runtime-compose-release-17 C:\Users\ankushsharma03\.gradle\caches\transforms-4\52d45d01b800c58726318a0dea1976fa\transformed\lifecycle-runtime-compose-release\res
+com.nagp.financetracker.app-navigation-runtime-ktx-2.7.7-18 C:\Users\ankushsharma03\.gradle\caches\transforms-4\5982fd272dc4908c901ac0eef1b04d01\transformed\navigation-runtime-ktx-2.7.7\res
+com.nagp.financetracker.app-material3-release-19 C:\Users\ankushsharma03\.gradle\caches\transforms-4\5b3e953387986c405bf4278fbf8e0742\transformed\material3-release\res
+com.nagp.financetracker.app-lifecycle-runtime-ktx-release-20 C:\Users\ankushsharma03\.gradle\caches\transforms-4\5c8e52baf79ccf1fdf49ef59d712c225\transformed\lifecycle-runtime-ktx-release\res
+com.nagp.financetracker.app-core-1.13.1-21 C:\Users\ankushsharma03\.gradle\caches\transforms-4\5e72b1eccf035531fe3baa5b0a743bd8\transformed\core-1.13.1\res
+com.nagp.financetracker.app-ui-tooling-data-release-22 C:\Users\ankushsharma03\.gradle\caches\transforms-4\655118545595cfbeb93ea8a5c2bcd204\transformed\ui-tooling-data-release\res
+com.nagp.financetracker.app-ui-text-release-23 C:\Users\ankushsharma03\.gradle\caches\transforms-4\67beedf1646f8fd1f6404fe06deb6228\transformed\ui-text-release\res
+com.nagp.financetracker.app-fragment-1.5.1-24 C:\Users\ankushsharma03\.gradle\caches\transforms-4\68b08585b140a6f6d33ff5ded7c1a397\transformed\fragment-1.5.1\res
+com.nagp.financetracker.app-room-runtime-2.6.1-25 C:\Users\ankushsharma03\.gradle\caches\transforms-4\7399b36a432c6ff194c77c9c74795993\transformed\room-runtime-2.6.1\res
+com.nagp.financetracker.app-ui-geometry-release-26 C:\Users\ankushsharma03\.gradle\caches\transforms-4\760ac3a9275d3d4dc6083ddfa3533c27\transformed\ui-geometry-release\res
+com.nagp.financetracker.app-lifecycle-viewmodel-ktx-2.8.3-27 C:\Users\ankushsharma03\.gradle\caches\transforms-4\7b0567bc70655764db38c0f4c22f795c\transformed\lifecycle-viewmodel-ktx-2.8.3\res
+com.nagp.financetracker.app-lifecycle-viewmodel-release-28 C:\Users\ankushsharma03\.gradle\caches\transforms-4\7e17aa4923ab1b326de9e3a02afa8344\transformed\lifecycle-viewmodel-release\res
+com.nagp.financetracker.app-navigation-common-ktx-2.7.7-29 C:\Users\ankushsharma03\.gradle\caches\transforms-4\84db9afb3c0c71521ca1831d1fbb149d\transformed\navigation-common-ktx-2.7.7\res
+com.nagp.financetracker.app-sqlite-ktx-2.4.0-30 C:\Users\ankushsharma03\.gradle\caches\transforms-4\8586b57ed2332fdbe99e2cd70835081b\transformed\sqlite-ktx-2.4.0\res
+com.nagp.financetracker.app-animation-core-release-31 C:\Users\ankushsharma03\.gradle\caches\transforms-4\88166ea34970676e5d707c4350ba620d\transformed\animation-core-release\res
+com.nagp.financetracker.app-sqlite-2.4.0-32 C:\Users\ankushsharma03\.gradle\caches\transforms-4\88ef575165e06f92851c9790988b65ed\transformed\sqlite-2.4.0\res
+com.nagp.financetracker.app-material-ripple-release-33 C:\Users\ankushsharma03\.gradle\caches\transforms-4\980f51858868f8a3630ee3b763721be9\transformed\material-ripple-release\res
+com.nagp.financetracker.app-navigation-compose-2.7.7-34 C:\Users\ankushsharma03\.gradle\caches\transforms-4\9a8db3671ee0eaa4643e9bd9fa8b44cf\transformed\navigation-compose-2.7.7\res
+com.nagp.financetracker.app-material-release-35 C:\Users\ankushsharma03\.gradle\caches\transforms-4\9aee426d62b7196ae6d70254958c3b2e\transformed\material-release\res
+com.nagp.financetracker.app-lifecycle-livedata-core-ktx-2.8.3-36 C:\Users\ankushsharma03\.gradle\caches\transforms-4\9d5de32606882eafada7285a19fcdd6a\transformed\lifecycle-livedata-core-ktx-2.8.3\res
+com.nagp.financetracker.app-emoji2-1.3.0-37 C:\Users\ankushsharma03\.gradle\caches\transforms-4\a41e6afc2c9d761777a6ec721319fe0b\transformed\emoji2-1.3.0\res
+com.nagp.financetracker.app-ui-util-release-38 C:\Users\ankushsharma03\.gradle\caches\transforms-4\a64e6cfe277ef64a7c5aadc36281d05f\transformed\ui-util-release\res
+com.nagp.financetracker.app-lifecycle-livedata-core-2.8.3-39 C:\Users\ankushsharma03\.gradle\caches\transforms-4\ab4815dab85fc9b93b983fb4b21d18f9\transformed\lifecycle-livedata-core-2.8.3\res
+com.nagp.financetracker.app-customview-poolingcontainer-1.0.0-40 C:\Users\ankushsharma03\.gradle\caches\transforms-4\ac35c2be2a8e0ea0a17716cdcdf72108\transformed\customview-poolingcontainer-1.0.0\res
+com.nagp.financetracker.app-foundation-release-41 C:\Users\ankushsharma03\.gradle\caches\transforms-4\b2b49e1b97815a81d1d89672c609093b\transformed\foundation-release\res
+com.nagp.financetracker.app-activity-1.9.0-42 C:\Users\ankushsharma03\.gradle\caches\transforms-4\bca60b49e48c70d9a886c7aca84d5d49\transformed\activity-1.9.0\res
+com.nagp.financetracker.app-ui-tooling-preview-release-43 C:\Users\ankushsharma03\.gradle\caches\transforms-4\bffc240c35ed536a087a21ef38fae7fa\transformed\ui-tooling-preview-release\res
+com.nagp.financetracker.app-savedstate-1.2.1-44 C:\Users\ankushsharma03\.gradle\caches\transforms-4\c1adcdbf540b71ebb56ffffb95a68e37\transformed\savedstate-1.2.1\res
+com.nagp.financetracker.app-navigation-runtime-2.7.7-45 C:\Users\ankushsharma03\.gradle\caches\transforms-4\c24154dd0bfddf758b10d06fcf838fa5\transformed\navigation-runtime-2.7.7\res
+com.nagp.financetracker.app-runtime-saveable-release-46 C:\Users\ankushsharma03\.gradle\caches\transforms-4\c5f1b88f4c086a0dcb8f4e5100063863\transformed\runtime-saveable-release\res
+com.nagp.financetracker.app-startup-runtime-1.1.1-47 C:\Users\ankushsharma03\.gradle\caches\transforms-4\c8a9b88a2ab716ebf636b6437cb6bb82\transformed\startup-runtime-1.1.1\res
+com.nagp.financetracker.app-material-icons-extended-release-48 C:\Users\ankushsharma03\.gradle\caches\transforms-4\cf42f00abf14519a5ba891f31513aad6\transformed\material-icons-extended-release\res
+com.nagp.financetracker.app-lifecycle-viewmodel-savedstate-2.8.3-49 C:\Users\ankushsharma03\.gradle\caches\transforms-4\cfe56b01f47573b9c192a2f4eb38230a\transformed\lifecycle-viewmodel-savedstate-2.8.3\res
+com.nagp.financetracker.app-profileinstaller-1.3.1-50 C:\Users\ankushsharma03\.gradle\caches\transforms-4\d39081573207c60e00105f73ea883394\transformed\profileinstaller-1.3.1\res
+com.nagp.financetracker.app-core-runtime-2.2.0-51 C:\Users\ankushsharma03\.gradle\caches\transforms-4\d5111bc79715fb51174f2c6c11e34c43\transformed\core-runtime-2.2.0\res
+com.nagp.financetracker.app-datastore-preferences-release-52 C:\Users\ankushsharma03\.gradle\caches\transforms-4\d790ecea1f9777bbbe1e9d11abc69a3e\transformed\datastore-preferences-release\res
+com.nagp.financetracker.app-runtime-release-53 C:\Users\ankushsharma03\.gradle\caches\transforms-4\e182dbc57fdcc5c3be12273e47357da6\transformed\runtime-release\res
+com.nagp.financetracker.app-foundation-layout-release-54 C:\Users\ankushsharma03\.gradle\caches\transforms-4\e1d28a0c1569df544fc9d56fa3c13338\transformed\foundation-layout-release\res
+com.nagp.financetracker.app-ui-tooling-release-55 C:\Users\ankushsharma03\.gradle\caches\transforms-4\e3bcc8a9d81090e5a1b4ec45c3da35d6\transformed\ui-tooling-release\res
+com.nagp.financetracker.app-lifecycle-process-2.8.3-56 C:\Users\ankushsharma03\.gradle\caches\transforms-4\e47ed9cba58dc896d0e4b1d2b9015e76\transformed\lifecycle-process-2.8.3\res
+com.nagp.financetracker.app-hilt-navigation-compose-1.2.0-57 C:\Users\ankushsharma03\.gradle\caches\transforms-4\e4cce4e454fce1920b2ac971b9801996\transformed\hilt-navigation-compose-1.2.0\res
+com.nagp.financetracker.app-android-database-sqlcipher-4.5.4-58 C:\Users\ankushsharma03\.gradle\caches\transforms-4\e6ba92ad2064aca941abe47e19b7aae1\transformed\android-database-sqlcipher-4.5.4\res
+com.nagp.financetracker.app-lifecycle-viewmodel-compose-release-59 C:\Users\ankushsharma03\.gradle\caches\transforms-4\f47c60702c6605179955010f85ff4de4\transformed\lifecycle-viewmodel-compose-release\res
+com.nagp.financetracker.app-annotation-experimental-1.4.0-60 C:\Users\ankushsharma03\.gradle\caches\transforms-4\f80cc4b43ffb96feb8ca80a73f1465b3\transformed\annotation-experimental-1.4.0\res
+com.nagp.financetracker.app-navigation-common-2.7.7-61 C:\Users\ankushsharma03\.gradle\caches\transforms-4\f88ff8a81cdc204e501f9cb97df518e8\transformed\navigation-common-2.7.7\res
+com.nagp.financetracker.app-resValues-62 C:\Users\ankushsharma03\OneDrive - Nagarro\NAGP\Android_App\app\build\generated\res\resValues\debug
+com.nagp.financetracker.app-packageDebugResources-63 C:\Users\ankushsharma03\OneDrive - Nagarro\NAGP\Android_App\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.nagp.financetracker.app-packageDebugResources-64 C:\Users\ankushsharma03\OneDrive - Nagarro\NAGP\Android_App\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.nagp.financetracker.app-debug-65 C:\Users\ankushsharma03\OneDrive - Nagarro\NAGP\Android_App\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.nagp.financetracker.app-debug-66 C:\Users\ankushsharma03\OneDrive - Nagarro\NAGP\Android_App\app\src\debug\res
+com.nagp.financetracker.app-main-67 C:\Users\ankushsharma03\OneDrive - Nagarro\NAGP\Android_App\app\src\main\res
